@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+Arabic:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 <script src="lang.js?v=2"></script>
 </head>
 <body>
@@ -23,6 +23,7 @@
   <a class="brand" href="./"><img src="img/icon.png" alt=""><span data-lang="ar">دافية</span><span data-lang="en">Dafya</span></a>
   <nav>
     <a class="hide-sm" href="#features"><span data-lang="ar">المميزات</span><span data-lang="en">Features</span></a>
+    <a class="hide-sm" href="#pricing"><span data-lang="ar">الأسعار</span><span data-lang="en">Pricing</span></a>
     <a href="privacy.html"><span data-lang="ar">الخصوصية</span><span data-lang="en">Privacy</span></a>
     <button class="theme" id="themeBtn" type="button" aria-label="Dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="#f0a73a" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5" fill="#f0a73a" stroke="none"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3 7 7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7"/></svg></button><button class="lang" id="langBtn" type="button">English</button>
   </nav>
@@ -37,9 +38,11 @@
     <div class="chips" data-lang="ar"><span>🍳 وصفات</span><span>🧹 مهام</span><span>💰 مصروف</span><span>⭐ أولاد</span><span>🔔 تذكيرات</span></div>
     <div class="chips" data-lang="en"><span>🍳 Recipes</span><span>🧹 Chores</span><span>💰 Budget</span><span>⭐ Kids</span><span>🔔 Reminders</span></div>
     <div class="badges">
-      <span class="badge">▶ <span><small data-lang="ar">قريبًا على</small><small data-lang="en">Coming soon on</small>Google Play</span></span>
+      <a class="badge live" href="https://play.google.com/store/apps/details?id=app.dafya.home" target="_blank" rel="noopener">▶ <span><small data-lang="ar">حمّليها من</small><small data-lang="en">Get it on</small>Google Play</span></a>
       <span class="badge"> <span><small data-lang="ar">قريبًا على</small><small data-lang="en">Coming soon on</small>App Store</span></span>
     </div>
+    <p class="trial" data-lang="ar">🎁 جرّبي كل المميزات ببلاش 7 أيام، من غير فيزا.</p>
+    <p class="trial" data-lang="en">🎁 Try every feature free for 7 days. No card needed.</p>
   </div>
   <div class="shot">
     <img data-lang="ar" src="img/ar_phone.webp" alt="دافية – الشاشة الرئيسية">
@@ -60,12 +63,12 @@
       <p data-lang="en">Daily, weekly and monthly chores for every room, with a progress meter.</p></div>
     <div class="f"><div class="ic">🛒</div>
       <h3 data-lang="ar">المطبخ والمخزون</h3><h3 data-lang="en">Kitchen & pantry</h3>
-      <p data-lang="ar">مخطط وجبات، وقايمة تسوق، ومخزون بيرجع «متوفر» أول ما تشتري.</p>
-      <p data-lang="en">Meal planner, shopping list, and a pantry that restocks as soon as you buy.</p></div>
+      <p data-lang="ar">مخطط وجبات، وقايمة تسوق، ومخزون بيرجع «متوفر» أول ما تشتري، وتنبيه قبل ما أي حاجة تخلص صلاحيتها.</p>
+      <p data-lang="en">Meal planner, shopping list, a pantry that restocks as soon as you buy, and alerts before food expires.</p></div>
     <div class="f"><div class="ic">💰</div>
       <h3 data-lang="ar">فلوس البيت</h3><h3 data-lang="en">Household money</h3>
-      <p data-lang="ar">الدخل والمصاريف والفواتير والاشتراكات، واعرفي باقي معاكي كام.</p>
-      <p data-lang="en">Income, expenses, bills and subscriptions — always know what's left.</p></div>
+      <p data-lang="ar">المرتب والدخل الإضافي والمصاريف والفواتير، بعملة بلدك، واعرفي باقي معاكي كام.</p>
+      <p data-lang="en">Salary, extra income, expenses and bills, in your own currency. Always know what's left.</p></div>
     <div class="f"><div class="ic">⭐</div>
       <h3 data-lang="ar">الأولاد</h3><h3 data-lang="en">Kids</h3>
       <p data-lang="ar">ملف لكل طفل، ومهام بالنجوم، ومكافآت إنتي اللي بتختاريها.</p>
@@ -74,6 +77,18 @@
       <h3 data-lang="ar">تذكيرات زي المنبه</h3><h3 data-lang="en">Alarm-style reminders</h3>
       <p data-lang="ar">كل يوم، كل أسبوع، أو أيام تختاريها. وقفل برقم سري ووضع ليلي.</p>
       <p data-lang="en">Daily, weekly, or the days you pick. Plus a PIN lock and dark mode.</p></div>
+    <div class="f"><div class="ic">💬</div>
+      <h3 data-lang="ar">شاركي على واتساب</h3><h3 data-lang="en">Share on WhatsApp</h3>
+      <p data-lang="ar">ابعتي قايمة التسوق أو المهام لأي حد في البيت بضغطة واحدة.</p>
+      <p data-lang="en">Send the shopping list or chores to anyone at home in one tap.</p></div>
+    <div class="f"><div class="ic">💾</div>
+      <h3 data-lang="ar">نسخة احتياطية في ملف</h3><h3 data-lang="en">Backup to a file</h3>
+      <p data-lang="ar">احفظي كل بياناتك في ملف على Drive أو iCloud، ورجّعيها على أي تليفون جديد. ودافية بتفكّرك كل أسبوع.</p>
+      <p data-lang="en">Save all your data to a file on Drive or iCloud and restore it on any new phone. Dafya reminds you weekly.</p></div>
+    <div class="f"><div class="ic">🌍</div>
+      <h3 data-lang="ar">عربي وإنجليزي</h3><h3 data-lang="en">Arabic & English</h3>
+      <p data-lang="ar">غيّري اللغة في أي وقت، وأول ما تفتحي التطبيق بيوريكي خطوة بخطوة تستخدميه إزاي.</p>
+      <p data-lang="en">Switch language anytime, and a short guided tour shows you around on first launch.</p></div>
   </div>
   <div class="shots" data-lang="ar">
     <img src="img/ar_2_recipes.webp" alt="" loading="lazy"><img src="img/ar_4_house.webp" alt="" loading="lazy"><img src="img/ar_6_kids.webp" alt="" loading="lazy">
@@ -81,6 +96,39 @@
   <div class="shots" data-lang="en">
     <img src="img/en_2_recipes.webp" alt="" loading="lazy"><img src="img/en_4_house.webp" alt="" loading="lazy"><img src="img/en_6_kids.webp" alt="" loading="lazy">
   </div>
+</div></section>
+
+<section id="pricing" class="pricing"><div class="wrap">
+  <h2 data-lang="ar">ابدئي ببلاش، واختاري اللي يناسبك</h2><h2 data-lang="en">Start free, then pick what suits you</h2>
+  <p class="lead" data-lang="ar">التحميل مجاني، وكل المميزات مفتوحة 7 أيام. بعدها اختاري:</p>
+  <p class="lead" data-lang="en">Free to download, with every feature unlocked for 7 days. After that, choose:</p>
+  <div class="plans">
+    <div class="plan">
+      <div class="ic">🎁</div>
+      <h3 data-lang="ar">تجربة مجانية</h3><h3 data-lang="en">Free trial</h3>
+      <div class="pp" data-lang="ar">7 أيام</div><div class="pp" data-lang="en">7 days</div>
+      <p data-lang="ar">كل المميزات، من غير فيزا ومن غير حساب.</p>
+      <p data-lang="en">Every feature. No card, no account.</p>
+    </div>
+    <div class="plan">
+      <div class="ic">📅</div>
+      <h3 data-lang="ar">اشتراك سنوي</h3><h3 data-lang="en">Yearly plan</h3>
+      <div class="pp" data-lang="ar">كل سنة</div><div class="pp" data-lang="en">Every year</div>
+      <p data-lang="ar">بيتجدد تلقائي كل سنة، وتقدري تلغيه في أي وقت من Google Play.</p>
+      <p data-lang="en">Renews automatically each year. Cancel anytime from Google Play.</p>
+    </div>
+    <div class="plan best">
+      <span class="tag" data-lang="ar">عرض الإطلاق 🎉</span><span class="tag" data-lang="en">Launch offer 🎉</span>
+      <div class="ic">♾️</div>
+      <h3 data-lang="ar">مدى الحياة</h3><h3 data-lang="en">Lifetime</h3>
+      <div class="pp" data-lang="ar">دفعة واحدة</div><div class="pp" data-lang="en">One payment</div>
+      <p data-lang="ar">تدفعي مرة واحدة والتطبيق يفضل مفتوح على طول. سعر خاص بمناسبة الإطلاق لفترة محدودة.</p>
+      <p data-lang="en">Pay once and keep the app unlocked forever. Special launch price for a limited time.</p>
+    </div>
+  </div>
+  <p class="lead small" data-lang="ar">السعر بيظهر بعملة بلدك في Google Play، والدفع كله بيتم عن طريق Google Play.</p>
+  <p class="lead small" data-lang="en">Prices are shown in your local currency on Google Play, and all payments go through Google Play.</p>
+  <p class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=app.dafya.home" target="_blank" rel="noopener"><span data-lang="ar">حمّلي دافية من Google Play</span><span data-lang="en">Get Dafya on Google Play</span></a></p>
 </div></section>
 
 <section><div class="wrap"><div class="priv">
